@@ -1,0 +1,13 @@
+/* TalentFlow AI design tokens */
+.tf {
+  --ivory: #fbf7ee; --cream: #f1e9d8; --paper: #fffdf8; --line: #ded3bc; --line-soft: #ebe2cf;
+  --ink: #1f2a24; --ink-2: #535e53; --pine: #143226; --forest: #1f4a38; --forest-2: #2c5d48;
+  --sage: #8fa88b; --mist: #dfe8da; --mist-2: #edf2e8;
+  --terra: #a34a2f; --terra-tint: #f5e0d5; --gold: #b9831a; --gold-ink: #74540f; --gold-tint: #f6e9c8;
+  --c1: #1f7d57; --c2: #b9831a; --c3: #a34a2f; --c4: #3a72b0;
+  --serif: 'Newsreader Variable', Newsreader, Georgia, 'Times New Roman', serif;
+  --sans: 'Hanken Grotesk Variable', 'Hanken Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  --r: 6px; --r-lg: 12px;
+  --shadow: 0 1px 2px rgb(31 42 36 / 0.06), 0 8px 24px -12px rgb(31 42 36 / 0.22);
+  --pad: 40px;
+}
